@@ -459,6 +459,7 @@
     };
 
     const ATTRACTIONS = [
+      { id: 'dreamworks-celebration', name: 'DreamWorks Imagination Celebration', parks: ['USF'], opened: 2024, type: ['show'], indoor: true, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 0, popularity: 12 },
       // --- MULTI-PARK GLOBAL ATTRACTIONS ---
       { id: 'forbidden-journey', name: 'Harry Potter and the Forbidden Journey', parks: ['IOA', 'USH', 'USJ', 'USB'], opened: 2010, type: ['dark-ride', 'simulator'], indoor: true, water: false, ip: ['wizarding', 'movie'], singleRider: true, heightReq: 48, popularity: 44 },
       { id: 'flight-of-hippogriff', name: 'Flight of the Hippogriff', parks: ['IOA', 'USH', 'USJ', 'USB'], opened: 2000, type: ['coaster'], indoor: false, water: false, ip: ['wizarding', 'movie'], singleRider: false, heightReq: 36, popularity: 26 },
@@ -467,12 +468,12 @@
       { id: 'mario-kart-bowsers-challenge', name: 'Mario Kart: Bowser’s Challenge / Koopa’s Challenge', parks: ['EPIC', 'USH', 'USJ'], opened: 2021, type: ['dark-ride', 'interactive'], indoor: true, water: false, ip: ['nintendo'], singleRider: true, heightReq: 40, popularity: 38 },
       { id: 'yoshis-adventure', name: 'Yoshi’s Adventure', parks: ['EPIC', 'USJ'], opened: 2021, type: ['dark-ride', 'interactive'], indoor: false, water: false, ip: ['nintendo'], singleRider: false, heightReq: 34, popularity: 21 },
       { id: 'mine-cart-madness', name: 'Mine-Cart Madness', parks: ['EPIC', 'USJ'], opened: 2024, type: ['coaster'], indoor: false, water: false, ip: ['nintendo'], singleRider: true, heightReq: 40, popularity: 33 },
-      { id: 'minion-mayhem', name: 'Despicable Me Minion Mayhem', parks: ['USF', 'USH', 'USJ', 'USB', 'USS'], opened: 2012, type: ['simulator'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 40, popularity: 29 },
-      { id: 'villain-con-minion-blast', name: 'Illumination’s Villain-Con Minion Blast', parks: ['USF', 'USJ'], opened: 2023, type: ['interactive'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 16 },
+      { id: 'minion-mayhem', name: 'Despicable Me Minion Mayhem', parks: ['USF', 'USH', 'USJ', 'USB', 'USS'], opened: 2012, type: ['simulator'], indoor: true, water: false, ip: ['illumination', 'movie'], singleRider: false, heightReq: 40, popularity: 29 },
+      { id: 'villain-con-minion-blast', name: 'Illumination’s Villain-Con Minion Blast', parks: ['USF', 'USJ'], opened: 2023, type: ['interactive'], indoor: true, water: false, ip: ['illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 16 },
       { id: 'simpsons-ride', name: 'The Simpsons Ride', parks: ['USF', 'USH'], opened: 2008, type: ['simulator'], indoor: true, water: false, ip: ['tv'], singleRider: false, heightReq: 40, popularity: 25 },
       { id: 'jurassic-park-river-adventure', name: 'Jurassic Park River Adventure / The Ride', parks: ['IOA', 'USJ'], opened: 1996, type: ['water-ride', 'dark-ride'], indoor: false, water: true, ip: ['movie', 'jurassic', 'spielberg'], singleRider: true, heightReq: 42, popularity: 30 },
       { id: 'waterworld-show', name: 'WaterWorld (Stunt Show)', parks: ['USH', 'USJ', 'USS', 'USB'], opened: 1995, type: ['show', 'water-ride'], indoor: false, water: true, ip: ['movie'], singleRider: false, heightReq: 0, popularity: 24 },
-      { id: 'untrainable-dragon', name: 'The Untrainable Dragon / Untrainable', parks: ['EPIC', 'USB'], opened: 2021, type: ['show'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 13 },
+      { id: 'untrainable-dragon', name: 'The Untrainable Dragon / Untrainable', parks: ['EPIC', 'USB'], opened: 2021, type: ['show'], indoor: true, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 0, popularity: 13 },
 
       // --- UNIVERSAL STUDIOS FLORIDA (USF) EXCLUSIVES ---
       { id: 'gringotts', name: 'Harry Potter and the Escape from Gringotts', parks: ['USF'], opened: 2014, type: ['coaster', 'dark-ride', 'simulator'], indoor: true, water: false, ip: ['wizarding', 'movie'], singleRider: true, heightReq: 42, popularity: 42 },
@@ -482,7 +483,7 @@
       { id: 'race-through-ny', name: 'Race Through New York Starring Jimmy Fallon', parks: ['USF'], opened: 2017, type: ['simulator'], indoor: true, water: false, ip: ['tv'], singleRider: false, heightReq: 40, popularity: 10 },
       { id: 'bourne-stuntacular', name: 'The Bourne Stuntacular', parks: ['USF'], opened: 2020, type: ['show'], indoor: true, water: false, ip: ['movie'], singleRider: false, heightReq: 0, popularity: 13 },
       { id: 'horror-make-up', name: 'Universal Orlando’s Horror Make-Up Show', parks: ['USF'], opened: 1990, type: ['show'], indoor: true, water: false, ip: ['monsters', 'movie'], singleRider: false, heightReq: 0, popularity: 8 },
-      { id: 'trolls-trollercoaster', name: 'Trolls Trollercoaster', parks: ['USF'], opened: 2024, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 36, popularity: 7 },
+      { id: 'trolls-trollercoaster', name: 'Trolls Trollercoaster', parks: ['USF'], opened: 2024, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 36, popularity: 7 },
       { id: 'kang-kodos', name: 'Kang & Kodos’ Twirl ‘n’ Hurl', parks: ['USF'], opened: 2013, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['tv'], singleRider: false, heightReq: 0, popularity: 6 },
 
       // --- ISLANDS OF ADVENTURE (IOA) EXCLUSIVES ---
@@ -504,18 +505,18 @@
       { id: 'stardust-racers', name: 'Stardust Racers', parks: ['EPIC'], opened: 2025, type: ['coaster'], indoor: false, water: false, ip: ['original'], singleRider: true, heightReq: 48, popularity: 36 },
       { id: 'monsters-unchained', name: 'Monsters Unchained: The Frankenstein Experiment', parks: ['EPIC'], opened: 2025, type: ['dark-ride', 'simulator'], indoor: true, water: false, ip: ['monsters', 'movie'], singleRider: true, heightReq: 48, popularity: 35 },
       { id: 'ministry-of-magic', name: 'Harry Potter and the Battle at the Ministry', parks: ['EPIC'], opened: 2025, type: ['dark-ride', 'simulator'], indoor: true, water: false, ip: ['wizarding', 'movie'], singleRider: true, heightReq: 40, popularity: 38 },
-      { id: 'hiccups-wing-gliders', name: 'Hiccup’s Wing Gliders', parks: ['EPIC'], opened: 2025, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 40, popularity: 25 },
+      { id: 'hiccups-wing-gliders', name: 'Hiccup’s Wing Gliders', parks: ['EPIC'], opened: 2025, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 40, popularity: 25 },
       { id: 'curse-of-werewolf', name: 'Curse of the Werewolf', parks: ['EPIC'], opened: 2025, type: ['coaster', 'spinner'], indoor: false, water: false, ip: ['monsters', 'movie'], singleRider: true, heightReq: 40, popularity: 22 },
-      { id: 'fyre-drill', name: 'Fyre Drill', parks: ['EPIC'], opened: 2025, type: ['water-ride', 'interactive'], indoor: false, water: true, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 12 },
-      { id: 'dragon-racers-rally', name: 'Dragon Racer’s Rally', parks: ['EPIC'], opened: 2025, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 48, popularity: 10 },
+      { id: 'fyre-drill', name: 'Fyre Drill', parks: ['EPIC'], opened: 2025, type: ['water-ride', 'interactive'], indoor: false, water: true, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 0, popularity: 12 },
+      { id: 'dragon-racers-rally', name: 'Dragon Racer’s Rally', parks: ['EPIC'], opened: 2025, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 48, popularity: 10 },
       { id: 'constellation-carousel', name: 'Constellation Carousel', parks: ['EPIC'], opened: 2025, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['original'], singleRider: false, heightReq: 0, popularity: 9 },
 
       // --- UNIVERSAL STUDIOS HOLLYWOOD (USH) EXCLUSIVES ---
-      { id: 'studio-tour', name: 'World-Famous Studio Tour', parks: ['USH'], opened: 1964, type: ['dark-ride', 'simulator'], indoor: false, water: false, ip: ['movie', 'jurassic', 'spielberg', 'dreamworks-illumination'], singleRider: false, heightReq: 0, popularity: 35 },
+      { id: 'studio-tour', name: 'World-Famous Studio Tour', parks: ['USH'], opened: 1964, type: ['dark-ride', 'simulator'], indoor: false, water: false, ip: ['movie', 'jurassic', 'spielberg'], singleRider: false, heightReq: 0, popularity: 35 },
       { id: 'hollywood-drift', name: 'Fast & Furious: Hollywood Drift', parks: ['USH'], opened: 2026, type: ['coaster'], indoor: false, water: false, ip: ['movie'], singleRider: true, heightReq: 48, popularity: 34 },
       { id: 'jurassic-world-the-ride', name: 'Jurassic World – The Ride', parks: ['USH'], opened: 2019, type: ['water-ride', 'dark-ride'], indoor: false, water: true, ip: ['movie', 'jurassic'], singleRider: true, heightReq: 42, popularity: 28 },
-      { id: 'secret-life-of-pets', name: 'The Secret Life of Pets: Off the Leash', parks: ['USH'], opened: 2021, type: ['dark-ride'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 34, popularity: 20 },
-      { id: 'kung-fu-panda-theatre', name: 'DreamWorks Theatre Featuring Kung Fu Panda', parks: ['USH'], opened: 2018, type: ['show', 'simulator'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 12 },
+      { id: 'secret-life-of-pets', name: 'The Secret Life of Pets: Off the Leash', parks: ['USH'], opened: 2021, type: ['dark-ride'], indoor: true, water: false, ip: ['illumination', 'movie'], singleRider: false, heightReq: 34, popularity: 20 },
+      { id: 'kung-fu-panda-theatre', name: 'DreamWorks Theatre Featuring Kung Fu Panda', parks: ['USH'], opened: 2018, type: ['show', 'simulator'], indoor: true, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 0, popularity: 12 },
 
       // --- VOLCANO BAY (VB) EXCLUSIVES ---
       { id: 'krakatau', name: 'Krakatau Aqua Coaster', parks: ['VB'], opened: 2017, type: ['coaster', 'water-ride'], indoor: false, water: true, ip: ['original'], singleRider: false, heightReq: 42, popularity: 24 },
@@ -532,39 +533,39 @@
       { id: 'detective-conan-4d', name: 'Detective Conan 4-D Live Show: Jewel Under the Starry Sky', parks: ['USJ'], opened: 2024, type: ['show', 'simulator'], indoor: true, water: false, ip: ['anime', 'tv'], singleRider: false, heightReq: 0, popularity: 12 },
       { id: 'elmos-go-go-skateboard', name: 'Elmo’s Go-Go Skateboard', parks: ['USJ'], opened: 2015, type: ['flat-ride'], indoor: false, water: false, ip: ['tv'], singleRider: false, heightReq: 36, popularity: 8 },
       { id: 'flying-snoopy', name: 'The Flying Snoopy', parks: ['USJ'], opened: 2012, type: ['flat-ride'], indoor: false, water: false, ip: ['comic', 'tv'], singleRider: false, heightReq: 36, popularity: 10 },
-      { id: 'freeze-ray-sliders', name: 'Freeze Ray Sliders', parks: ['USJ'], opened: 2018, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['movie', 'dreamworks-illumination'], singleRider: false, heightReq: 36, popularity: 10 },      
+      { id: 'freeze-ray-sliders', name: 'Freeze Ray Sliders', parks: ['USJ'], opened: 2018, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['movie', 'illumination'], singleRider: false, heightReq: 36, popularity: 10 },      
 
       // --- UNIVERSAL STUDIOS SINGAPORE (USS) EXCLUSIVES ---
       { id: 'battlestar-galactica', name: 'Battlestar Galactica: HUMAN vs. CYLON', parks: ['USS'], opened: 2010, type: ['coaster'], indoor: false, water: false, ip: ['tv'], singleRider: true, heightReq: 49, popularity: 32 },
       { id: 'jurassic-park-rapids', name: 'Jurassic Park Rapids Adventure', parks: ['USS'], opened: 2010, type: ['water-ride'], indoor: false, water: true, ip: ['movie', 'jurassic', 'spielberg'], singleRider: true, heightReq: 42, popularity: 24 },
       { id: 'canopy-flyer', name: 'Canopy Flyer', parks: ['USS'], opened: 2010, type: ['coaster'], indoor: false, water: false, ip: ['movie', 'jurassic'], singleRider: true, heightReq: 36, popularity: 14 },
-      { id: 'puss-in-boots', name: 'Puss In Boots’ Giant Journey', parks: ['USS'], opened: 2015, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: true, heightReq: 39, popularity: 19 },
-      { id: 'enchanted-airways', name: 'Enchanted Airways', parks: ['USS'], opened: 2010, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 36, popularity: 15 },
+      { id: 'puss-in-boots', name: 'Puss In Boots’ Giant Journey', parks: ['USS'], opened: 2015, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks', 'movie'], singleRider: true, heightReq: 39, popularity: 19 },
+      { id: 'enchanted-airways', name: 'Enchanted Airways', parks: ['USS'], opened: 2010, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 36, popularity: 15 },
       { id: 'spaghetti-space-chase', name: 'Sesame Street Spaghetti Space Chase', parks: ['USS'], opened: 2013, type: ['dark-ride'], indoor: true, water: false, ip: ['tv'], singleRider: false, heightReq: 36, popularity: 13 },
       { id: 'treasure-hunters-uss', name: 'Treasure Hunters', parks: ['USS'], opened: 2010, type: ['flat-ride'], indoor: false, water: false, ip: ['original'], singleRider: false, heightReq: 0, popularity: 9 },
-      { id: 'buggie-boogie', name: 'Buggie Boogie', parks: ['USS'], opened: 2025, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['movie', 'dreamworks-illumination'], singleRider: false, heightReq: 0, popularity: 9 },      
+      { id: 'buggie-boogie', name: 'Buggie Boogie', parks: ['USS'], opened: 2025, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['movie', 'illumination'], singleRider: false, heightReq: 0, popularity: 9 },      
 
       // --- UNIVERSAL STUDIOS BEIJING (USB) EXCLUSIVES ---
       { id: 'decepticoaster', name: 'Decepticoaster', parks: ['USB'], opened: 2021, type: ['coaster'], indoor: false, water: false, ip: ['movie'], singleRider: true, heightReq: 54, popularity: 28 },
       { id: 'jurassic-world-adventure', name: 'Jurassic World Adventure', parks: ['USB'], opened: 2021, type: ['dark-ride', 'simulator'], indoor: true, water: false, ip: ['movie', 'jurassic'], singleRider: true, heightReq: 42, popularity: 26 },
-      { id: 'kung-fu-panda-dragon-warrior', name: 'Kung Fu Panda Journey of the Dragon Warrior', parks: ['USB'], opened: 2021, type: ['water-ride', 'dark-ride'], indoor: true, water: true, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 32, popularity: 20 },
+      { id: 'kung-fu-panda-dragon-warrior', name: 'Kung Fu Panda Journey of the Dragon Warrior', parks: ['USB'], opened: 2021, type: ['water-ride', 'dark-ride'], indoor: true, water: true, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 32, popularity: 20 },
       { id: 'jurassic-flyers-usb', name: 'Jurassic Flyers', parks: ['USB'], opened: 2021, type: ['coaster'], indoor: false, water: false, ip: ['movie', 'jurassic'], singleRider: true, heightReq: 39, popularity: 16 },
       { id: 'lights-camera-action-usb', name: 'Lights Camera Action! Hosted by Steven Spielberg', parks: ['USB', 'USS'], opened: 2021, type: ['show'], indoor: true, water: false, ip: ['movie', 'spielberg'], singleRider: false, heightReq: 0, popularity: 14 },
-      { id: 'loop-dee-doop-dee', name: 'Loop-Dee Doop-Dee', parks: ['USB'], opened: 2021, type: ['coaster'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 36, popularity: 11 },
+      { id: 'loop-dee-doop-dee', name: 'Loop-Dee Doop-Dee', parks: ['USB'], opened: 2021, type: ['coaster'], indoor: true, water: false, ip: ['illumination', 'movie'], singleRider: false, heightReq: 36, popularity: 11 },
 
       // --- UNIVERSAL KIDS RESORT (UKR - FRISCO, TEXAS, OPENED JULY 2026) ---
       { id: 'cretaceous-coaster', name: 'Jurassic World: Cretaceous Coaster', parks: ['UKR'], opened: 2026, type: ['coaster'], indoor: false, water: false, ip: ['movie', 'jurassic'], singleRider: false, heightReq: 36, popularity: 17 },
-      { id: 'trollsfest-express', name: 'Rhonda’s TrollsFest Express', parks: ['UKR'], opened: 2026, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 36, popularity: 13 },
-      { id: 'happily-ogre-after', name: 'Shrek & Fiona’s Happily Ogre After', parks: ['UKR'], opened: 2026, type: ['dark-ride'], indoor: true, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 15 },
+      { id: 'trollsfest-express', name: 'Rhonda’s TrollsFest Express', parks: ['UKR'], opened: 2026, type: ['coaster'], indoor: false, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 36, popularity: 13 },
+      { id: 'happily-ogre-after', name: 'Shrek & Fiona’s Happily Ogre After', parks: ['UKR'], opened: 2026, type: ['dark-ride'], indoor: true, water: false, ip: ['dreamworks', 'movie'], singleRider: false, heightReq: 0, popularity: 15 },
       { id: 'mrs-puffs-boating-school', name: 'Mrs. Puff’s Boating School', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['tv'], singleRider: false, heightReq: 36, popularity: 14 },
       { id: 'barnacle-bus', name: 'Barnacle Bus', parks: ['UKR'], opened: 2026, type: ['flat-ride'], indoor: false, water: false, ip: ['tv'], singleRider: false, heightReq: 30, popularity: 14 },      
       { id: 'jellyfish-jamboree', name: 'Jellyfish Fields Jamboree', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['tv'], singleRider: false, heightReq: 0, popularity: 14 },     
       { id: 'bobbing-barrels', name: 'Bobbing Barrels', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: true, ip: ['tv'], singleRider: false, heightReq: 36, popularity: 14 },       
-      { id: 'bello-bay-cruise', name: 'Bello Bay Cruise', parks: ['UKR'], opened: 2026, type: ['water-ride'], indoor: false, water: true, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 40, popularity: 50 },
-      { id: 'bello-bay-golf', name: 'Bello Bay Golf Cart Derby', parks: ['UKR'], opened: 2026, type: ['flat-ride'], indoor: false, water: false, ip: ['dreamworks-illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 10 },      
+      { id: 'bello-bay-cruise', name: 'Bello Bay Cruise', parks: ['UKR'], opened: 2026, type: ['water-ride'], indoor: false, water: true, ip: ['illumination', 'movie'], singleRider: false, heightReq: 40, popularity: 50 },
+      { id: 'bello-bay-golf', name: 'Bello Bay Golf Cart Derby', parks: ['UKR'], opened: 2026, type: ['flat-ride'], indoor: false, water: false, ip: ['illumination', 'movie'], singleRider: false, heightReq: 0, popularity: 10 },      
       { id: 'pteranodrop', name: 'Pteranodrop', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip: ['movie', 'jurassic'], singleRider: false, heightReq: 36, popularity: 11 },
-      { id: 'hair-in-the-clouds', name: 'Hair in the Clouds', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip:['movie', 'dreamworks-illumination'], singleRider: false, heightReq: 36, popularity: 10 },
-      { id: 'swings-over-del-mar', name: 'Swings Over Del-Mar', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip:['movie', 'dreamworks-illumination'], singleRider: false, heightReq: 42, popularity: 10},
+      { id: 'hair-in-the-clouds', name: 'Hair in the Clouds', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip:['movie', 'dreamworks'], singleRider: false, heightReq: 36, popularity: 10 },
+      { id: 'swings-over-del-mar', name: 'Swings Over Del-Mar', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip:['movie', 'dreamworks'], singleRider: false, heightReq: 42, popularity: 10},
       { id: 'mr-dna-double-helix', name: 'Mr. DNA’s Double Helix Spin', parks: ['UKR'], opened: 2026, type: ['flat-ride', 'spinner'], indoor: false, water: false, ip:['movie', 'spielberg', 'jurassic'], singleRider: false, heightReq: 39, popularity: 10}
     ];
 
@@ -601,7 +602,19 @@
       // Franchises / IP
       { id: 'ip-wizarding', label: 'Wizarding World', short: 'Potter', group: 'ip', difficulty: 'standard', icon: '⚡', test: a => a.ip.includes('wizarding') },
       { id: 'ip-jurassic', label: 'Jurassic Park / Jurassic World', short: 'Jurassic', group: 'ip', difficulty: 'standard', icon: '🦖', test: a => a.ip.includes('jurassic') },
-      { id: 'ip-dw-illumination', label: 'DreamWorks or Illumination', short: 'DW/Illum', group: 'ip', difficulty: 'standard', icon: '🐉', test: a => a.ip.includes('dreamworks-illumination') },
+      { id: 'ip-dreamworks', label: 'DreamWorks', short: 'DreamWorks', group: 'ip', difficulty: 'standard', icon: '🐉', test: a => a.ip.includes('dreamworks') },
+      { id: 'ip-illumination', label: 'Illumination', short: 'Illumination', group: 'ip', difficulty: 'standard', icon: '💡', test: a => a.ip.includes('illumination') },
+      { id: 'type-sim', label: 'Simulator', short: 'Simulator', group: 'type', difficulty: 'standard', icon: '🕶️', test: a => a.type.includes('simulator') },
+      { id: 'type-darkonly', label: 'Dark Ride', short: 'Dark Ride', group: 'type', difficulty: 'standard', icon: '🚪', test: a => a.type.includes('dark-ride') },
+      { id: 'type-flat', label: 'Flat Ride', short: 'Flat Ride', group: 'type', difficulty: 'standard', icon: '🎡', test: a => a.type.includes('flat-ride') },
+      { id: 'era-90s', label: 'Opened Before 2000', short: 'Opened Before 2000', group: 'era', difficulty: 'standard', icon: '📼', test: a => a.opened < 2000 },
+      { id: 'era-2010s', label: 'Opened in the 2010s', short: 'Opened in the 2010s', group: 'era', difficulty: 'standard', icon: '📆', test: a => a.opened >= 2010 && a.opened < 2020 },
+      { id: 'era-2020s', label: 'Opened in the 2020s', short: 'Opened in the 2020s', group: 'era', difficulty: 'standard', icon: '📅', test: a => a.opened >= 2020 && a.opened < 2030 },
+      { id: 'height-short', label: 'Minimum Height 1–39″', short: 'Minimum Height 1–39″', group: 'spec', difficulty: 'nerd', icon: '📏', test: a => a.heightReq > 0 && a.heightReq < 40 },
+      { id: 'height-medium', label: 'Minimum Height 40–47″', short: 'Minimum Height 40–47″', group: 'spec', difficulty: 'nerd', icon: '📐', test: a => a.heightReq >= 40 && a.heightReq < 48 },
+      { id: 'reach-global', label: 'In the U.S. and Asia', short: 'In the U.S. and Asia', group: 'spec', difficulty: 'standard', icon: '🌏', test: a => a.parks.some(p => ['USF','USH','EPIC','IOA','VB','UKR'].includes(p)) && a.parks.some(p => ['USS','USJ','USB'].includes(p)) },
+      { id: 'name-the', label: '“The” in the Name', short: '“The” in the Name', group: 'name', difficulty: 'nerd', icon: '🔤', test: a => /\bthe\b/i.test(a.name) },
+      { id: 'name-long', label: '5+ Words in the Name', short: '5+ Words in the Name', group: 'name', difficulty: 'nerd', icon: '📝', test: a => a.name.split(/\s+/).filter(w => /[a-z0-9]/i.test(w)).length >= 5 },
       { id: 'ip-movie', label: 'Based on a Movie', short: 'Movie IP', group: 'ip', difficulty: 'standard', icon: '🍿', test: a => a.ip.includes('movie') },
       { id: 'ip-original-nonmovie', label: 'Not Based on a Movie', short: 'Non-Film', group: 'ip', difficulty: 'nerd', icon: '🎮', test: a => !a.ip.includes('movie') },
       { id: 'ip-spielberg', label: 'Steven Spielberg Connection', short: 'Spielberg', group: 'ip', difficulty: 'nerd', icon: '🎥', test: a => a.ip.includes('spielberg') },
@@ -838,7 +851,11 @@
         state.unlimitedGuesses = existingSave.unlimitedGuesses || false;
         state.gameOver = existingSave.gameOver;
         if (existingSave.board && existingSave.board.rows.length > 0) {
-          state.board = existingSave.board;
+          // JSON drops functions. Restore predicates, keeping legacy daily puzzles playable.
+          const resolve = cat => cat.id === 'ip-dw-illumination'
+            ? { ...cat, test: a => a.id === 'studio-tour' || a.ip.includes('dreamworks') || a.ip.includes('illumination') }
+            : CATEGORIES.find(c => c.id === cat.id);
+          state.board = { rows: existingSave.board.rows.map(resolve), cols: existingSave.board.cols.map(resolve) };
         } else {
           initBoard(); // fallback if board wasn't cached
         }
